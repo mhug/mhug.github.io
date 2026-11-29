@@ -4,7 +4,6 @@ date: 2016-10-11
 links:
   - type: pdf
     url: https://edoc.hu-berlin.de/items/a7025f4c-872d-43dc-9aae-5268e08200ea 
-featured: true
 weight: 30
 summary: 'Eine Geschichte des chemischen Elements »Selen«'
 
