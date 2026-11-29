@@ -31,6 +31,13 @@ Lab](https://lab.sbb.berlin/3d-digitalisate-im-kompakkt-viewer/), dem
 zentralen Hub für die digitalen Geistes- und Sozialwissenschaften der
 Staatsbibliothek, vorgestellt.
 
+<figure style="display: flex; flex-direction: column; align-items: center; width: 100%; margin: 1.5em 0;">
+<img src="wunderhaus.gif" alt="Description" width="50%; display: block; margin: 0 auto;">
+<figcaption style="font-size: 0.9em; color: gray;">Moving Image aus
+»Das Wunderhaus, 1927.</figcaption>
+</figure>
+
+
 Auf Grundlage dieser Vorarbeiten startete 2023 schließlich das von der
 DFG finanzierte Projekt »[Pop-up 3D – Digitalisierung und interaktive
 Visualisierung historischer Spielbilderbücher in
